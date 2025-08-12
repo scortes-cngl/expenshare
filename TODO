@@ -1,0 +1,4 @@
+- Add migrations.
+- Add code linters: pylint, black, mypy, etc.
+- Add CLI.
+- Reorganize folders: infrastructure, app. layer, domain layer, etc.
